@@ -1,6 +1,6 @@
 Layout 1 basic
 
-'''css
+```css
 display: grid;
         gap: .5em;
         grid-template-columns: 1fr 1fr 1fr 1fr;
@@ -9,4 +9,4 @@ display: grid;
         "header header header header"
         "nav main main main"
         "footer footer footer footer";
-'''
+```
