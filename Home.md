@@ -10,3 +10,6 @@ display: grid;
         "nav main main main"
         "footer footer footer footer";
 ```
+
+elke fr staat voor een lijn. het getal ervoor bepaald de grootte in vergelijking tot de rest.
+bij grid-template-rows staat in het midden 3fr zodat de nav en main 60 procent zijn van het scherm.
