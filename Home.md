@@ -13,3 +13,5 @@ display: grid;
 
 elke fr staat voor een lijn. het getal ervoor bepaald de grootte in vergelijking tot de rest.
 bij grid-template-rows staat in het midden 3fr zodat de nav en main 60 procent zijn van het scherm.
+
+Bij elke basic layout opdracht pas je deze waardes aan en het aantal lijnen. Zo kan je elke basic layout creëren.
